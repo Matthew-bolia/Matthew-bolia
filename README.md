@@ -6,10 +6,10 @@ Basé en RDC (Républic Démocratique Du Congo), je construis des applications m
 Ce que je maîtrise :
 <p align="left">
 <img 
-src="https://skillicons.dev/icons?i=flutter,firebase,figma,html,css,js,Node.js,Express.js,postgresql,mysql,docker,postman,git,github" width="2000"/>
+src="https://skillicons.dev/icons?i=flutter,firebase,figma,html,css,js,node.js,express.js,postgresql,mysql,docker,postman,git,github" width="2000"/>
 </p>
 
-Mes Objectifs en 2026 :
+Mes Objectifs en 2027 :
 - Développer des solutions MVP pour les startups locales et internationales.
 - Collaborer sur des projets Open Source à fort impact.
 - Optimiser l'expérience utilisateur pour les connexions instables.
